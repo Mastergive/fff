@@ -1,0 +1,14 @@
+launcher-cc-username=NassemRB
+launcher-cc-password=uDgZ2Uh0Ld5ou+t9scr+QpHKHLrfh/nz1AqXAyAJugM=
+launcher-session=uDgZ2Uh0Ld4qLbGSB9dkdKCeANIwfFPrdwbLojExWQl13zOpi+VufiicqWn2arxhpMccAO86ocrKpiHTBNENSbxvvrAfwwQ6Ia8AwHNyd5Wj3sVYrAGoW6h/cRTrLJhfVVvTVjGxiOz9q/zud7XFQVSb2JZAuHajclXJaOKKbJTdlRZ2bpfaD8h8Cquujs1BOOlm3GSfsCjypQzWfsLaXyhvPjNVHoQlYEs9JSi+IqWy1qTiC5SicP9eH3WLNu1tAf+jjHSk630haq+IbW6399ing0V/Eknx
+launcher-server=[ClassiCube PvP Club]
+launcher-username=NassemRB
+launcher-ip=78.98.127.88
+launcher-port=25569
+launcher-mppass=uDgZ2Uh0Ld6d1oWV7RsF1MD7HLAsbgBiZGhjTM4SC6A0h5HWsSWLJmOMgVcJCNi9
+mode-classic=False
+nostalgia-customblocks=True
+nostalgia-usecpe=True
+nostalgia-servertextures=True
+nostalgia-classictablist=False
+nostalgia-classicoptions=False

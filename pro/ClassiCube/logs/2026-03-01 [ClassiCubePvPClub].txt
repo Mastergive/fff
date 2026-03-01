@@ -1,0 +1,406 @@
+[14:48:56] Welcome back NassemRB! You've been here 20 times!
+[14:48:56] Welcome to my server!
+[14:48:56] + [a] NassemRB connected
+[14:48:58] Blue_3dx: o/
+[14:49:09] Noclip is currently disabled
+[14:49:13] [a] NassemRB: hm
+[14:49:15] [a] NassemRB: whats this
+[14:49:16] About [ClassiCube PvP Club]
+[14:49:16]   782 players total. (5 online, 1 banned)
+[14:49:16]   26 levels total (4 loaded). Currency is moneys.
+[14:49:16]   Been up for 20h 41m 47s, running MCGalaxy 1.9.5.1
+[14:49:16] > https://github.com/ClassiCube/MCGalaxy
+[14:49:16]   Player positions are updated 10 times/second
+[14:49:16]   Owner is Blue_3dx
+[14:49:17] Only Guest+ can use /Players
+[14:49:18] Blue_3dx: pvp
+[14:49:20] geometrydash21 was slain by Vana2pio
+[14:49:20] Vana2pio has won the round!
+[14:49:20] [a] NassemRB: ur server?
+[14:49:21] Blue_3dx: server
+[14:49:22] 9z: come guys
+[14:49:23] Blue_3dx: yes
+[14:49:24] + kerem1545 connected
+[14:49:27] - geometrydash21 disconnected
+[14:49:27] Vana2pio wins the duel because the opponent disconnected!
+[14:49:27] Vana2pio went to lobby
+[14:49:29] Console [Alive]: hosted on ludinko's rpi
+[14:49:33] [a] NassemRB: how many server do you own??? lmao
+[14:49:37] Cannot use /goto, already joining a map.
+[14:49:37] NassemRB went to main
+[14:49:39] Console [Alive]: like 2 at this moment
+[14:49:39] Vana2pio: wihout textures gg
+[14:49:42] Noclip is currently disabled
+[14:49:43] Console [Alive]: bluepixel is down rn
+[14:49:46] 9z: come guys
+[14:49:48] kerem1545: i have 5 serve lul
+[14:49:50] - Vana2pio disconnected
+[14:49:51] + Rowan2005 connected
+[14:49:56] Rowan2005: hi
+[14:49:57] kerem1545 went to main
+[14:50:05] - kerem1545 disconnected
+[14:50:13] [a] NassemRB: java is installed ☺
+[14:50:16] Found opponent, queuing match...
+[14:50:16] Blue_3dx went to crystal
+[14:50:16] NassemRB went to crystal
+[14:50:17] Blue_3dx: nice
+[14:50:19] Noclip is currently disabled
+[14:50:21] Console [Alive]: also
+[14:50:21] [a] NassemRB: bruh how
+[14:50:23] [a] NassemRB: how u do this
+[14:50:24] Console [Alive]: ?
+[14:50:28] Buildable: ON
+[14:50:28] Deletable: ON
+[14:50:30] Console [Alive]: the cpe message type?
+[14:50:32] [a] NassemRB: no
+[14:50:34] Rowan2005 went to main
+[14:50:36] [a] NassemRB: nvm
+[14:50:44] NassemRB [Intentional Game Design]
+[14:50:44] Blue_3dx has won the round!
+[14:50:46] 9z: any1 duel?
+[14:50:50] [a] NassemRB: wow
+[14:50:51] Blue_3dx [Intentional Game Design]
+[14:50:51] NassemRB has won the round!
+[14:50:51] NassemRB [Intentional Game Design]
+[14:50:51] Blue_3dx has won the round!
+[14:50:51] NassemRB has died 220 times
+[14:50:51] [a] NassemRB: bro
+[14:50:56] NassemRB [Intentional Game Design]
+[14:50:56] Blue_3dx has won the round!
+[14:50:57] [Health] Offhanded a Totem of Undying (reserved). Remaining
+[14:50:57] > usages: 10
+[14:50:57] 9z went to sword
+[14:50:57] Rowan2005 went to sword
+[14:50:59] Blue_3dx: ?
+[14:51:04] Console [Alive]: do you want sounds as well?
+[14:51:08] - Rowan2005 disconnected
+[14:51:08] 9z wins the duel because the opponent disconnected!
+[14:51:08] 9z went to lobby
+[14:51:10] [a] NassemRB: how
+[14:51:14] [a] NassemRB: that would be so cool
+[14:51:16] Console [Alive]: you mean sounds?
+[14:51:19] [a] NassemRB: yes
+[14:51:23] Console [Alive]: i made a custom client
+[14:51:28] Console [Alive]: forked from morganas custom client
+[14:51:34] [a] NassemRB: does it support mac
+[14:51:35] 9z went to main
+[14:51:37] Console [Alive]: that adds sounds playback
+[14:51:47] Console [Alive]: want the client?
+[14:51:49] [a] NassemRB: yes
+[14:51:49] Blue_3dx fell from a high place
+[14:51:49] Blue_3dx has won the round!
+[14:51:52] Console [Alive]: hold on
+[14:51:52] [a] NassemRB: i need a mac version
+[14:51:53] Console [Alive]: windows?
+[14:51:54] Console [Alive]: ah
+[14:51:58] [Health] Offhand Totem used! Remaining: 9
+[14:51:59] Console [Alive]: lemme compile
+[14:52:03] Console [Alive]: if i can't idk, can you?
+[14:52:06] [a] NassemRB: use github actions from cc github
+[14:52:13] Console [Alive]: im doing this locally lol
+[14:52:21] 9z: anyone duel?
+[14:52:23] [a] NassemRB: its much faster and easier to do it from
+[14:52:23] > there
+[14:52:31] Blue_3dx: yea
+[14:52:35] [a] NassemRB: give me source code then
+[14:52:39] [a] NassemRB: i will compile
+[14:52:42] Console [Alive]: but it will take time to put every back
+[14:52:43] 9z: yo blue
+[14:52:44] Console [Alive]: onto a repo
+[14:52:45] Console [Alive]: hi
+[14:52:54] 9z: come sword pvp
+[14:52:55] [a] NassemRB: send it to discord
+[14:52:57] [a] NassemRB: or something
+[14:53:08] Blue_3dx was slain by NassemRB
+[14:53:08] NassemRB has won the round!
+[14:53:08] Blue_3dx has died 8200 times
+[14:53:14] Blue_3dx was slain by NassemRB
+[14:53:14] NassemRB has won the round!
+[14:53:19] Console [Alive]: riight
+[14:53:23] Blue_3dx was slain by NassemRB
+[14:53:23] NassemRB has won the round!
+[14:53:23] NassemRB has won!
+[14:53:23] Buildable: OFF
+[14:53:23] Deletable: OFF
+[14:53:23] NassemRB went to lobby
+[14:53:23] Blue_3dx went to lobby
+[14:53:24] Noclip is currently disabled
+[14:53:25] Console [Alive]: i need
+[14:53:33] Console [Alive]: xcode
+[14:53:35] Console [Alive]: i don't hae it
+[14:53:37] Console [Alive]: lol
+[14:53:38] [a] NassemRB: i will do it
+[14:53:41] [a] NassemRB: i think i have it
+[14:53:43] Console [Alive]: oki
+[14:53:47] Console [Alive]: hold on
+[14:54:08] [a] NassemRB: vsync is so broken in mac
+[14:54:10] [a] NassemRB: for me
+[14:54:10] - 9z disconnected
+[14:54:12] Blue_3dx: a
+[14:54:14] -- Using OpenGL (64 bit) --
+[14:54:14] Vendor: Intel Inc.
+[14:54:14] Renderer: Intel(R) Iris(TM) Graphics 550
+[14:54:14] GL version: 2.1 INTEL-12.10.12
+[14:54:14] Max texture size: (16384, 16384)
+[14:54:14] Depth buffer bits: 24
+[14:54:14] VRAM: 1536 MB, Fully HW accelerated
+[14:54:21] [a] NassemRB: Renderer: Intel(R) Iris(TM) Graphics 550
+[14:54:22] [a] NassemRB: lol
+[14:54:33] [a] NassemRB: it should be intel hd 520 :d
+[14:54:45] Blue_3dx: o
+[14:54:57] [a] NassemRB: anyways
+[14:55:05] Blue_3dx: mace pvp?
+[14:55:07] Blue_3dx: also
+[14:55:10] Blue_3dx: uploading...
+[14:55:17] [a] NassemRB: oh ok
+[14:56:00] Only 80+ can use /Referee
+[14:56:04] Only Guest+ can use /Ping
+[14:56:09] [a] NassemRB: btw how ur ping is 26ms
+[14:56:14] NassemRB went to main
+[14:56:14] Blue_3dx: eur
+[14:56:18] Blue_3dx: hosted?
+[14:56:29] [a] NassemRB: hosted by ur network?
+[14:56:34] Console [Alive]: nah
+[14:56:42] Console [Alive]: my ping was always this low
+[14:56:47] Console [Alive]: also
+[14:56:47] Console [Alive]: done
+[14:56:48] Console [Alive]: uploaded
+[14:57:07] Console [Alive]: btw put default.zip in
+[14:57:07] > ClassiCube/Audio/
+[14:57:17] Console [Alive]: and this client has some interesting
+[14:57:17] > features
+[14:57:26] Console [Alive]: like epilepsy inventory
+[14:57:36] [a] NassemRB: my discord web client is lagging too much
+[14:57:39] Console [Alive]: aka rainbow inventory
+[14:57:43] Console [Alive]: i always use web
+[14:57:47] Console [Alive]: its alwasy laggy
+[14:57:48] NassemRB fell in the void
+[14:57:48] Console [Alive]: always*
+[14:57:53] Noclip is currently disabled
+[14:57:54] Only 80+ can use /Referee
+[14:57:56] [%J≥Σ±⌡Σ±] ≤τΦ≥ Φ≥ αφ ⌠φΩφε÷φ Γε∞∞αφπ! ≤Φ∩: ≤±° /τΣδ∩!
+[14:57:57] Console [Alive]: also
+[14:57:58] Banned - Draw: 1, Perm: -20, max realms: 0
+[14:57:58] Player - Draw: 1, Perm: -2, max realms: 3
+[14:57:58] Guest - Draw: 1, Perm: 0, max realms: 3
+[14:57:58] Owner - Draw: 2147483647, Perm: 117, max realms: 2147483647
+[14:57:58] UnreachableRank - Draw: 1, Perm: 120, max realms: 3
+[14:58:01] Console [Alive]: you can play sounds anytime
+[14:58:04] Console [Alive]: with this client
+[14:58:10] Console [Alive]: ./client sound/sound3d
+[14:58:22] [a] NassemRB: you gaved me 2 files
+[14:58:25] Console [Alive]: yes
+[14:58:27] Console [Alive]: the zip
+[14:58:29] Console [Alive]: aka source
+[14:58:31] Console [Alive]: and zip2
+[14:58:33] Console [Alive]: default.zip
+[14:58:34] NassemRB fell in the void
+[14:58:38] [a] NassemRB: whats default.zip
+[14:58:42] Console [Alive]: default.zip is the audio
+[14:58:47] [a] NassemRB: huh
+[14:58:51] [a] NassemRB: how i will compile this
+[14:58:51] Console [Alive]: there are audio files
+[14:58:54] Console [Alive]: inside it
+[14:59:01] [a] NassemRB: where i should put it
+[14:59:06] Console [Alive]: you don't need to care about
+[14:59:06] > default.zip
+[14:59:11] Console [Alive]: for compilation
+[14:59:15] [a] NassemRB: ok
+[14:59:18] Console [Alive]: just put this in audio/
+[14:59:22] Console [Alive]: ClassiCube/audio/
+[15:00:01] Console [Alive]: after compilation, youll have sounds
+[15:00:01] > in cc ☻
+[15:00:16] Console [Alive]: youll be able to hear hit sounds,
+[15:00:16] > totem pops, mace hit, etc...
+[15:00:20] Console [Alive]: on this server
+[15:00:41] Console [Alive]: i yap too much
+[15:00:42] Console [Alive]: :sob:
+[15:01:36] + Ludinko23 connected
+[15:01:39] Blue_3dx: o///
+[15:01:40] Ludinko23: helo
+[15:01:42] Ludinko23: hi nassem
+[15:01:44] Blue_3dx: lud
+[15:01:45] Ludinko23: ye
+[15:01:56] Console [Alive]: hop on the smp o fchaos
+[15:02:01] Console [Alive]: i want to show you a new feature
+[15:02:03] Ludinko23: kkkkkkkkkkkkkkkkkkk
+[15:02:12] Ludinko23: i just came home
+[15:02:15] Ludinko23: i was touchin grass
+[15:02:16] Console [Alive]: ah
+[15:02:19] Console [Alive]: i don't
+[15:02:20] Console [Alive]: never
+[15:02:25] Console [Alive]: jk
+[15:02:27] Console [Alive]: (or not)
+[15:03:17] Console [Alive]: server started
+[15:03:21] Console [Alive]: you may join lud
+[15:03:42] Ludinko23: im on
+[15:03:49] Console [Alive]: im joining
+[15:04:43] [a] NassemRB: it gonna take me long time
+[15:04:45] NassemRB fell in the void
+[15:04:45] [a] NassemRB: to compile
+[15:04:49] Blue_3dx: ah
+[15:04:52] [a] NassemRB: i need xcode tho
+[15:04:55] [a] NassemRB: im installing it
+[15:05:05] Console [Alive]: wasnt apple dev paid
+[15:05:12] Console [Alive]: like 99$/year
+[15:05:12] Console [Alive]: ?
+[15:06:11] [a] NassemRB: why i would use that
+[15:06:17] Console [Alive]: idk
+[15:06:21] [a] NassemRB: no no
+[15:06:29] Ludinko23: Nassem?
+[15:06:32] [a] NassemRB: signing is paid
+[15:06:33] [a] NassemRB: yes
+[15:06:37] [a] NassemRB: oh hi ludin
+[15:06:43] NassemRB fell in the void
+[15:06:50] Ludinko23: abt the plugin i told ya bt
+[15:06:54] Ludinko23: in DMS
+[15:06:55] [a] NassemRB: i said sure
+[15:06:55] Ludinko23: DMs*
+[15:06:56] Ludinko23: yea
+[15:07:04] NassemRB fell in the void
+[15:07:06] Ludinko23: i just sent yay
+[15:07:11] Ludinko23: so just so you know
+[15:07:17] [a] NassemRB: o
+[15:07:22] [a] NassemRB: good
+[15:07:38] [a] NassemRB: im trying to compile blue_3dx' client in
+[15:07:38] > my hackintosh
+[15:07:57] NassemRB fell in the void
+[15:08:03] Ludinko23: ah
+[15:08:24] NassemRB went to lobby
+[15:08:25] Noclip is currently disabled
+[15:10:11] Blue_3dx: e
+[15:10:42] [a] NassemRB: its taking longer than expected
+[15:10:49] [a] NassemRB: blue
+[15:10:50] [a] NassemRB: wait
+[15:10:56] [a] NassemRB: how ludin is getting 232ms
+[15:11:04] Blue_3dx: wt
+[15:11:08] Blue_3dx: lol
+[15:11:15] [a] NassemRB: he host the server
+[15:11:20] Ludinko23: idk
+[15:11:23] Ludinko23: i think i joied
+[15:11:23] Blue_3dx: vLudinko23 - Lowest ping 4ms, average 164ms,
+[15:11:23] > highest 226ms
+[15:11:24] Ludinko23: using
+[15:11:25] Ludinko23: ze
+[15:11:28] Ludinko23: server list
+[15:11:29] Ludinko23: not locally
+[15:11:32] Console [Alive]: im built different
+[15:11:33] Ludinko23: 8ms
+[15:11:33] Console [Alive]: wait
+[15:11:35] [a] NassemRB: explains a lot
+[15:11:42] Console [Alive]: i never joined locally lol
+[15:11:47] Console [Alive]: my own servers
+[15:11:57] Ludinko23: i do a lot
+[15:12:03] [a] NassemRB: blue, ur ping goes from 27 to 70 and
+[15:12:03] > again to 27
+[15:12:18] Console [Alive]: the player list is cooked
+[15:12:21] Kostya537 has connected for the first time!
+[15:12:21] + Kostya537 connected
+[15:12:40] Kostya537 went to main
+[15:13:05] - Kostya537 disconnected
+[15:16:49] Blue_3dx: e
+[15:16:55] [a] NassemRB: o finally
+[15:17:01] Console [Alive]: installed?
+[15:17:02] Console [Alive]: xcode*
+[15:17:07] [a] NassemRB: time to compile stuffs
+[15:17:09] Console [Alive]: yay
+[15:17:48] Console [Alive]: i will now be able to damage your
+[15:17:48] > hearing!
+[15:17:50] Console [Alive]: jk*
+[15:19:30] Console [Alive]:             e
+[15:19:31] Console [Alive]: e
+[15:20:26] Console [Alive]: e
+[15:20:31] Console [Alive]: afkbrb
+[15:25:50] Ludinko23: Blue?
+[15:25:54] Blue_3dx: ?
+[15:25:58] Ludinko23: whatcha doin?
+[15:26:06] Ludinko23: and what is Nassem doing?
+[15:26:06] Blue_3dx: nothiing rn
+[15:26:10] Ludinko23: okay
+[15:26:17] Blue_3dx: compiling
+[15:26:20] Ludinko23: e
+[15:26:24] Blue_3dx: pvp?
+[15:26:36] Ludinko23: idk
+[15:26:44] Ludinko23 went to main
+[15:26:44] Blue_3dx went to main
+[15:26:58] Blue_3dx went to mace
+[15:26:58] Ludinko23 went to mace
+[15:27:09] Console [Alive]: lud
+[15:27:11] -NassemRB- is AFK auto: Not moved for 10m
+[15:27:11] Console [Alive]: spear no work
+[15:27:12] Console [Alive]: btw*
+[15:27:14] Ludinko23: ah
+[15:27:16] Console [Alive]: also
+[15:27:26] Console [Alive]: want to know the 1 tap kill strategy?
+[15:27:30] Ludinko23: nah
+[15:27:32] Ludinko23: im fine
+[15:27:34] Console [Alive]: why not
+[15:27:42] Console [Alive]: its very op
+[15:27:43] Ludinko23: bc youll use it on me while testing??
+[15:27:54] Ludinko23: go
+[15:27:55] Ludinko23: ahead
+[15:27:55] Ludinko23: and
+[15:28:12] -NassemRB- is no longer AFK
+[15:28:12] [a] NassemRB: a
+[15:28:15] Blue_3dx: wb
+[15:28:17] Ludinko23: hahahhaha
+[15:28:24] [a] NassemRB: not yet :d
+[15:28:30] Blue_3dx: lol
+[15:28:36] Blue_3dx: ho-
+[15:28:38] Blue_3dx: lud
+[15:28:40] Ludinko23: ye
+[15:28:46] Blue_3dx: ya used /heal?
+[15:28:54] Ludinko23: maybe-
+[15:29:02] Ludinko23: as ya can see
+[15:29:11] Blue_3dx: nnvm
+[15:29:37] Ludinko23 was slain by Blue_3dx
+[15:29:37] Blue_3dx has won the round!
+[15:29:40] Blue_3dx: lo?
+[15:29:40] Ludinko23: LOL
+[15:29:42] Blue_3dx: no /inv
+[15:29:42] Ludinko23: okay
+[15:29:45] Ludinko23: ye
+[15:29:47] Ludinko23: wait
+[15:29:53] Ludinko23: a person joined ze server
+[15:29:56] Ludinko23 was smashed by Blue_3dx
+[15:29:56] Blue_3dx has won the round!
+[15:30:03] Blue_3dx: which server?
+[15:30:08] Ludinko23: mine
+[15:30:10] Blue_3dx: o
+[15:30:10] Ludinko23: oki
+[15:30:12] Ludinko23: we can go
+[15:30:13] Ludinko23: fight
+[15:30:24] Blue_3dx: hold on
+[15:30:27] Blue_3dx has won the round!
+[15:30:30] Ludinko23: wat
+[15:30:31] Ludinko23 has won the round!
+[15:30:33] Blue_3dx: 2 2
+[15:30:50] Ludinko23 was smashed by Blue_3dx
+[15:30:50] Blue_3dx has won the round!
+[15:30:52] Ludinko23: gg
+[15:30:54] Blue_3dx: gg
+[15:30:58] Ludinko23 was smashed by Blue_3dx
+[15:30:58] Blue_3dx has won the round!
+[15:31:08] Blue_3dx has won the round!
+[15:31:13] Ludinko23 has won the round!
+[15:31:15] Blue_3dx: 4 4
+[15:31:16] Ludinko23: yay
+[15:31:22] Ludinko23: show me ze kill tactic
+[15:31:23] Ludinko23: op
+[15:31:25] Ludinko23: very op
+[15:31:31] Blue_3dx: this?
+[15:31:46] Ludinko23 was smashed by Blue_3dx
+[15:31:46] Blue_3dx has won the round!
+[15:31:46] Blue_3dx has won!
+[15:31:46] Blue_3dx went to lobby
+[15:31:46] Ludinko23 went to lobby
+[15:31:49] Ludinko23: gg
+[15:31:54] Blue_3dx: gggggg
+[15:32:25] Ludinko23: the person
+[15:32:28] Ludinko23: blue wanna play
+[15:32:34] Blue_3dx: e?
+[15:32:42] Ludinko23: my server
+[15:32:47] Ludinko23: till she/he leaves?
+[15:32:49] Ludinko23: bc
+[15:32:57] Ludinko23: no one joins my server :(
+[15:33:30] Ludinko23: Nassem hows the compiling goin?
